@@ -116,8 +116,16 @@
   .sl { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; color: #555; margin-top: 4px; }
   .sv { color: #0f766e; font-size: 13px; }
   .slr { width: 100%; margin: 2px 0 6px; accent-color: #0f766e; cursor: pointer; }
-  #tools.has-legend #fpanel { max-height: calc(100vh - 330px); }          /* stop above the legend */
-  #freset { position: sticky; bottom: -10px; width: 100%; text-align: left; background: #fff; padding: 8px 0 4px; }   /* always visible */
+  #fpanel { max-height: calc(100vh - 210px); max-height: calc(100dvh - 210px); }        /* dvh = visible height on phones */
+  #tools.has-legend #fpanel { max-height: calc(100vh - 250px); max-height: calc(100dvh - 250px); }
+  #tools.has-legend.lg-open #fpanel { max-height: calc(100vh - 330px); max-height: calc(100dvh - 330px); }   /* stop above the open legend */
+  #fhead { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center;
+           background: #fff; margin: -10px -12px 6px; padding: 8px 12px 4px; border-bottom: 1px solid #eee; }
+  #fhead b { font-size: 13px; }
+  #lgbtn { border: 0; background: none; font: inherit; font-size: 12.5px; font-weight: 700; color: #0f766e; cursor: pointer; padding: 4px 2px; }
+  #legend #lgbody { display: block; margin: 0; }
+  #legend.closed #lgbody { display: none; }
+  #legend.closed { padding: 2px 8px; }
   #legend i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #aaa; }
 </style>
 </head>
@@ -134,9 +142,9 @@
     <button id="ftoggle" type="button" aria-expanded="false"><span id="ftxt"></span><span id="fbadge" class="badge" hidden></span></button>
   </div>
   <div id="suggest" class="card" hidden></div>
-  <div id="fpanel" class="card" hidden><div id="fbody"></div><button id="freset" type="button" class="link"></button></div>
+  <div id="fpanel" class="card" hidden><div id="fhead"><b id="ftitle"></b><button id="freset" type="button" class="link"></button></div><div id="fbody"></div></div>
 </div>
-<div id="legend" class="card" hidden></div>
+<div id="legend" class="card" hidden><button id="lgbtn" type="button" aria-expanded="true"></button><div id="lgbody"></div></div>
 <aside id="panel" aria-live="polite"><button id="panel-close" aria-label="Close">×</button><div id="panel-content"></div></aside>
 <div class="msg" id="msg" style="display:none"></div>
 
@@ -160,7 +168,7 @@ const T = {
         today: '¡Hoy!', inDays: n => n === 1 ? 'mañana' : 'en ' + n + ' días', anniversary: 'aniversario',
         dateRange: 'Fecha de la conmemoración', from: 'Desde', to: 'Hasta',
         pToday: 'Hoy', p7: '7 días', p30: '30 días', pMonth: 'Este mes', lg7: 'En 7 días o menos', lg30: 'En 8 a 30 días',
-        lgLater: 'Más adelante', wrap: 'cruza fin de año', noPhoto: 'Foto no disponible' },
+        lgLater: 'Más adelante', wrap: 'cruza fin de año', noPhoto: 'Foto no disponible', legend: 'Leyenda' },
   en: { title: 'Ecuador · Points of Interest', titleFest: 'Ecuador · Festivities', places: 'places', towns: 'towns',
         more: 'More', source: 'Source', err: 'Could not load the data.', elevation: 'Elevation', climate: 'Climate',
         koppen: 'Köppen-Geiger', location: 'Location', province: 'Province', canton: 'Canton', classification: 'Classification',
@@ -173,7 +181,7 @@ const T = {
         today: 'Today!', inDays: n => n === 1 ? 'tomorrow' : 'in ' + n + ' days', anniversary: 'anniversary',
         dateRange: 'Commemoration date', from: 'From', to: 'To',
         pToday: 'Today', p7: '7 days', p30: '30 days', pMonth: 'This month', lg7: 'In 7 days or less', lg30: 'In 8 to 30 days',
-        lgLater: 'Later', wrap: 'spans New Year', noPhoto: 'No photo available' }
+        lgLater: 'Later', wrap: 'spans New Year', noPhoto: 'No photo available', legend: 'Legend' }
 };
 let lang = 'en';
 try { lang = localStorage.getItem('lang') || (navigator.language || 'en').slice(0, 2); } catch (e) {}
@@ -204,7 +212,8 @@ const val = (v, unit = '', d = 1) => {
   const n = parseFloat(v);
   return isFinite(n) ? n.toLocaleString(lang, { maximumFractionDigits: d }) + (unit ? ' ' + unit : '') : '';
 };
-const prec = v => val(v, 'mm', parseFloat(v) < 100 ? 1 : 0);   // keep a decimal for small values
+const PREC_X = 10;                               // precipitation in the CSVs is in cm; shown and filtered in mm (set to 1 if the CSV is already in mm)
+const prec = v => val(parseFloat(v) * PREC_X, 'mm', 0);
 const monthName = v => {                         // accepts 1-12, English or Spanish month names
   const s = norm(String(v || ''));
   let n = parseInt(s, 10);
@@ -241,7 +250,7 @@ function parseDate(r) {                          // reads the English 'date' col
 const NUMS = [
   { key: 'altitude', alt: 'altitud', label: 'elevation', unit: 'm' },
   { key: 'mean_temp', label: 'meanTemp', unit: '\u00b0C' },
-  { key: 'mean_prec', label: 'meanPrec', unit: 'mm' }
+  { key: 'mean_prec', label: 'meanPrec', unit: 'mm', scale: PREC_X }
 ];
 const DS = {
   poi: { id: 'poi', csv: 'data/pois.csv', title: 'title', unit: 'places', ph: 'searchPh', nums: NUMS,
@@ -355,6 +364,7 @@ function buildFest(rec, full) {
   body.appendChild(evs);
   if (!full) { moreButton(body, rec); compactEnv(body, r); }
   else { section(body, t.location, [[t.province, r.province ? sentence(r.province) : ''], [t.canton, titleCase(r.canton)]]); climateSections(body, r); }
+  if (r.fuente || r.source) body.appendChild(el('div', 'src', t.source + ': ' + pick(r, 'fuente', 'source')));
   root.appendChild(body);
   return root;
 }
@@ -558,7 +568,7 @@ function ingest(ds, data) {
     rec._name = norm(rec.events ? rec.r.canton : (rec.r.nombre || '') + ' ' + (rec.r.name || ''));
     rec._num = {};
     ds.nums.forEach(n => {
-      const x = parseFloat(g(rec.r, n.key, n.alt || n.key)); rec._num[n.key] = x;
+      const x = parseFloat(g(rec.r, n.key, n.alt || n.key)) * (n.scale || 1); rec._num[n.key] = x;
       if (isFinite(x)) { const q = ranges[n.key] || (ranges[n.key] = [x, x]); q[0] = Math.min(q[0], x); q[1] = Math.max(q[1], x); }
     });
     ds.feats.set(rec.key, feature(rec, rec.events ? { days: rec.days } : {}));
@@ -630,17 +640,23 @@ $('panel-close').onclick = closePanel;
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closePanel(); });
 
 // ---------- UI ----------
+let legendOpen = window.innerWidth > 640;         // collapsed by default on phones
+function setLegend(open) {
+  legendOpen = open;
+  $('legend').classList.toggle('closed', !open); $('tools').classList.toggle('lg-open', open);
+  $('lgbtn').textContent = (open ? '\u25be ' : '\u25b8 ') + T[lang].legend; $('lgbtn').setAttribute('aria-expanded', String(open));
+}
 function refreshUI() {
   const t = T[lang], ds = cur;
   $('title').textContent = t[ds.title]; $('q').placeholder = t[ds.ph];
-  $('ftxt').textContent = t.filters; $('freset').textContent = t.reset;
+  $('ftxt').textContent = t.filters; $('ftitle').textContent = t.filters; $('freset').textContent = t.reset;
   document.querySelector('[data-ds="poi"]').textContent = t.tabPlaces; document.querySelector('[data-ds="fest"]').textContent = t.tabFest;
   document.querySelectorAll('#fbody [data-t]').forEach(e => { e.textContent = t[e.dataset.t] + (e.dataset.u ? ' (' + e.dataset.u + ')' : ''); });
   const lg = $('legend'); lg.hidden = !ds.events; $('tools').classList.toggle('has-legend', !!ds.events);
-  lg.replaceChildren(...[['#e11d48', t.lg7], ['#f97316', t.lg30], ['#7c3aed', t.lgLater]].map(([c, s]) => {
+  $('lgbody').replaceChildren(...[['#e11d48', t.lg7], ['#f97316', t.lg30], ['#7c3aed', t.lgLater]].map(([c, s]) => {
     const d = el('div'), i = el('i'); i.style.background = c; d.appendChild(i); d.appendChild(el('span', '', s)); return d; }));
   Object.values(DS).filter(d => d.loaded).forEach(d => { buildSelects(d); if (d.events) readDates(d); });
-  updateCount(); renderSuggest();
+  setLegend(legendOpen); updateCount(); renderSuggest();
 }
 function setLang(l) {
   lang = l;
@@ -666,7 +682,8 @@ async function switchTo(id) {
 
 document.querySelectorAll('.lang button').forEach(b => { b.onclick = () => setLang(b.dataset.l); });
 document.querySelectorAll('.tabs button').forEach(b => { b.onclick = () => switchTo(b.dataset.ds); });
-$('ftoggle').onclick = () => { const o = $('fpanel').hidden; $('fpanel').hidden = !o; $('ftoggle').setAttribute('aria-expanded', String(o)); };
+$('lgbtn').onclick = () => setLegend(!legendOpen);
+$('ftoggle').onclick = () => { const o = $('fpanel').hidden; if (o && window.innerWidth <= 640) setLegend(false); $('fpanel').hidden = !o; $('ftoggle').setAttribute('aria-expanded', String(o)); };
 $('freset').onclick = resetFilters;
 const q = $('q');
 q.addEventListener('input', () => { cur.F.q = q.value; renderSuggest(); schedule(); });
