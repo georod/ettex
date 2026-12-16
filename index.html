@@ -113,6 +113,13 @@
   #legend div { display: flex; align-items: center; gap: 7px; margin: 2px 0; }
   .ph { width: 100%; height: min(170px, 22vh); background-size: cover; background-position: center bottom; background-color: #d5e3e1; }
   #panel .ph { height: auto; aspect-ratio: 3 / 2; }
+  #about-btn { margin-left: 4px; width: 30px; height: 30px; padding: 0; border: 1px solid #99d5cf; border-radius: 50%;
+               background: #f0fdfa; color: #0f766e; font: italic 700 15px Georgia, serif; cursor: pointer; align-self: center; }
+  .about ul { margin: 2px 0 8px; padding-left: 18px; font-size: 13.5px; line-height: 1.45; color: #222; }
+  .about li { margin-bottom: 4px; }
+  .about .foot { color: #777; font-size: 12.5px; margin-top: 12px; }
+  .cap { padding: 4px 14px 0; font-size: 11px; color: #777; line-height: 1.3; }
+  .cap a { color: #777; }
   .sl { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; color: #555; margin-top: 4px; }
   .sv { color: #0f766e; font-size: 13px; }
   .slr { width: 100%; margin: 2px 0 6px; accent-color: #0f766e; cursor: pointer; }
@@ -133,7 +140,7 @@
 <div id="map"></div>
 <div class="bar">
   <div class="card"><h1 id="title"></h1><small id="count"></small></div>
-  <div class="card lang"><button data-l="es">ES</button><button data-l="en">EN</button></div>
+  <div class="card lang"><button data-l="es">ES</button><button data-l="en">EN</button><button id="about-btn" type="button" aria-label="About">i</button></div>
 </div>
 <div id="tools">
   <div class="card tabs"><button data-ds="poi"></button><button data-ds="fest"></button></div>
@@ -168,7 +175,7 @@ const T = {
         today: '¡Hoy!', inDays: n => n === 1 ? 'mañana' : 'en ' + n + ' días', anniversary: 'aniversario',
         dateRange: 'Fecha de la conmemoración', from: 'Desde', to: 'Hasta',
         pToday: 'Hoy', p7: '7 días', p30: '30 días', pMonth: 'Este mes', lg7: 'En 7 días o menos', lg30: 'En 8 a 30 días',
-        lgLater: 'Más adelante', wrap: 'cruza fin de año', noPhoto: 'Foto no disponible', legend: 'Leyenda' },
+        lgLater: 'Más adelante', wrap: 'cruza fin de año', noPhoto: 'Foto no disponible', legend: 'Leyenda', photo: 'Foto', skipped: n => 'Se omitieron ' + n + ' filas con datos incompletos (ver consola)' },
   en: { title: 'Ecuador · Points of Interest', titleFest: 'Ecuador · Festivities', places: 'places', towns: 'towns',
         more: 'More', source: 'Source', err: 'Could not load the data.', elevation: 'Elevation', climate: 'Climate',
         koppen: 'Köppen-Geiger', location: 'Location', province: 'Province', canton: 'Canton', classification: 'Classification',
@@ -181,7 +188,7 @@ const T = {
         today: 'Today!', inDays: n => n === 1 ? 'tomorrow' : 'in ' + n + ' days', anniversary: 'anniversary',
         dateRange: 'Commemoration date', from: 'From', to: 'To',
         pToday: 'Today', p7: '7 days', p30: '30 days', pMonth: 'This month', lg7: 'In 7 days or less', lg30: 'In 8 to 30 days',
-        lgLater: 'Later', wrap: 'spans New Year', noPhoto: 'No photo available', legend: 'Legend' }
+        lgLater: 'Later', wrap: 'spans New Year', noPhoto: 'No photo available', legend: 'Legend', photo: 'Photo', skipped: n => n + ' rows skipped because of incomplete data (see console)' }
 };
 let lang = 'en';
 try { lang = localStorage.getItem('lang') || (navigator.language || 'en').slice(0, 2); } catch (e) {}
@@ -350,6 +357,14 @@ const dayColor = d => d <= 7 ? '#e11d48' : d <= 30 ? '#f97316' : '#7c3aed';
 function buildFest(rec, full) {
   const r = rec.r, t = T[lang], root = el('div'), body = el('div', 'poi-body');
   root.appendChild(photo(g(r, 'image_url'), placeholder));
+  const credit = g(r, 'image_credit');
+  if (g(r, 'image_url') && credit) {                // photo credit and license, linked to the Commons file page
+    const cap = el('div', 'cap'), lic = g(r, 'image_license'), src = g(r, 'image_source');
+    const txtNode = t.photo + ': ' + credit + (lic ? ' \u00b7 ' + lic : '');
+    if (/^https?:\/\//.test(src)) { const a = el('a', '', txtNode); a.href = src; a.target = '_blank'; a.rel = 'noopener'; cap.appendChild(a); }
+    else cap.textContent = txtNode;
+    root.appendChild(cap);
+  }
   body.appendChild(el('h2', '', titleCase(r.canton)));
   if (r.province) body.appendChild(el('span', 'chip', sentence(r.province)));
   const evs = el('div', 'events');
@@ -368,7 +383,55 @@ function buildFest(rec, full) {
   root.appendChild(body);
   return root;
 }
-const build = (rec, full) => rec.events ? buildFest(rec, full) : buildPoi(rec, full);
+const ABOUT = {
+  en: { title: 'About ETTEX',
+    intro: 'ETTEX (Ecuador Travel and Tourism Explorer) is an interactive, bilingual map of places of interest and local festivities in Ecuador.',
+    sections: [
+      { h: 'Data sources', items: [
+        'Places of interest and festivities: Ministerio de Turismo del Ecuador (MINTUR), Atractivos tur\u00edsticos del Ecuador (2019).',
+        'Climate regions: K\u00f6ppen-Geiger classification (10 km resolution).',
+        'Elevation: NASA Shuttle Radar Topography Mission (30 m resolution).',
+        'Air temperature: NASA, monthly, 0.5\u00b0 \u00d7 0.5\u00b0 grid (about 55 km).',
+        'Precipitation: NASA, monthly, 0.5\u00b0 \u00d7 0.5\u00b0 grid (about 55 km).'] },
+      { h: 'Tools', items: [
+        'Data engineering (base CSV files): Python, R and PostgreSQL/PostGIS.',
+        'Web app: Mapbox GL JS (map), Cloudinary (images) and GitHub Pages (hosting).'] },
+      { h: 'Good to know', items: [
+        'Climate values are regional estimates from coarse grids, not measurements at each site.',
+        'Anniversary is the number of years since the original date, counted at the next celebration.',
+        'Photos: places of interest from MINTUR; festivities from Wikimedia Commons (author and license shown under each photo).'] }],
+    foot: 'Built with the help of Claude (Anthropic).' },
+  es: { title: 'Acerca de ETTEX',
+    intro: 'ETTEX (Ecuador Travel and Tourism Explorer) es un mapa interactivo y biling\u00fce de lugares de inter\u00e9s y fiestas locales del Ecuador.',
+    sections: [
+      { h: 'Fuentes de datos', items: [
+        'Lugares de inter\u00e9s y fiestas: Ministerio de Turismo del Ecuador (MINTUR), Atractivos tur\u00edsticos del Ecuador (2019).',
+        'Regiones clim\u00e1ticas: clasificaci\u00f3n de K\u00f6ppen-Geiger (resoluci\u00f3n de 10 km).',
+        'Elevaci\u00f3n: Misi\u00f3n Topogr\u00e1fica Shuttle Radar (SRTM) de la NASA (resoluci\u00f3n de 30 m).',
+        'Temperatura del aire: NASA, mensual, cuadr\u00edcula de 0,5\u00b0 \u00d7 0,5\u00b0 (unos 55 km).',
+        'Precipitaci\u00f3n: NASA, mensual, cuadr\u00edcula de 0,5\u00b0 \u00d7 0,5\u00b0 (unos 55 km).'] },
+      { h: 'Herramientas', items: [
+        'Ingenier\u00eda de datos (archivos CSV base): Python, R y PostgreSQL/PostGIS.',
+        'Aplicaci\u00f3n web: Mapbox GL JS (mapa), Cloudinary (im\u00e1genes) y GitHub Pages (alojamiento).'] },
+      { h: 'Conviene saber', items: [
+        'Los valores clim\u00e1ticos son estimaciones regionales de cuadr\u00edculas gruesas, no mediciones en cada sitio.',
+        'El aniversario es el n\u00famero de a\u00f1os transcurridos desde la fecha original, contados en la pr\u00f3xima celebraci\u00f3n.',
+        'Fotos: los lugares de inter\u00e9s provienen del MINTUR; las de las fiestas, de Wikimedia Commons (el autor y la licencia aparecen debajo de cada foto).'] }],
+    foot: 'Creado con la ayuda de Claude (Anthropic).' }
+};
+function buildAbout() {
+  const a = ABOUT[lang], root = el('div', 'about'), body = el('div', 'poi-body');
+  body.appendChild(el('h2', '', a.title));
+  body.appendChild(el('p', '', a.intro));
+  a.sections.forEach(sec => {
+    body.appendChild(el('div', 'sec', sec.h));
+    const ul = el('ul'); sec.items.forEach(t => ul.appendChild(el('li', '', t))); body.appendChild(ul);
+  });
+  body.appendChild(el('p', 'foot', a.foot));
+  root.appendChild(body);
+  return root;
+}
+const build = (rec, full) => rec.about ? buildAbout() : rec.events ? buildFest(rec, full) : buildPoi(rec, full);
 
 // ---------- SEARCH & FILTERS ----------
 const SEL = ds => Object.fromEntries(ds.selects.map(f => [f.id, f]));
@@ -545,22 +608,25 @@ function resetFilters() {
 // ---------- DATA LOADING ----------
 function toast(msg) { const m = $('msg'); m.style.display = 'block'; m.textContent = msg; setTimeout(() => { m.style.display = 'none'; }, 6000); }
 function ingest(ds, data) {
-  const feats = [], now = today0(), groups = new Map(), ranges = {};
+  const feats = [], now = today0(), groups = new Map(), ranges = {}, skipped = [];
   const feature = (rec, props) => ({ type: 'Feature', properties: Object.assign({ gid: rec.key }, props), geometry: { type: 'Point', coordinates: rec.c } });
   data.forEach((r, i) => {
-    const lon = parseFloat(r.lon), lat = parseFloat(r.lat);
-    if (!isFinite(lon) || !isFinite(lat)) return;
-    if (!ds.events) {
-      const key = (r.gid || '').trim() || 'row' + i;
-      ds.rows.set(key, { key, r, c: [lon, lat] });
-      return;
-    }
-    const dt = parseDate(r); if (!dt) { console.warn('Unreadable date, row skipped:', r.id); return; }
-    const key = (r.code || r.osm_id || '').trim() || lon + ',' + lat;
-    if (!groups.has(key)) groups.set(key, { key, r, c: [lon, lat], events: [] });
-    const next = nextOcc(dt.m, dt.d, now);
-    groups.get(key).events.push({ r, m: dt.m, d: dt.d, y: dt.y, doy: doy(dt.m, dt.d), next,
-      days: Math.round((next - now) / 864e5), ann: next.getFullYear() - dt.y });
+    const who = 'id ' + (r.id || r.gid || '?') + ' (' + (r.canton || r.nombre || r.name || 'row ' + (i + 2)) + ')';
+    try {
+      const lon = parseFloat(r.lon), lat = parseFloat(r.lat);
+      if (!isFinite(lon) || !isFinite(lat)) { skipped.push(who + ': missing coordinates'); return; }
+      if (!ds.events) {
+        const key = (r.gid || '').trim() || 'row' + i;
+        ds.rows.set(key, { key, r, c: [lon, lat] });
+        return;
+      }
+      const dt = parseDate(r); if (!dt) { skipped.push(who + ': no readable date'); return; }
+      const next = nextOcc(dt.m, dt.d, now); if (!next) { skipped.push(who + ': impossible date ' + dt.d + '/' + dt.m); return; }
+      const key = (r.code || r.osm_id || '').trim() || lon + ',' + lat;
+      if (!groups.has(key)) groups.set(key, { key, r, c: [lon, lat], events: [] });
+      groups.get(key).events.push({ r, m: dt.m, d: dt.d, y: dt.y, doy: doy(dt.m, dt.d), next,
+        days: Math.round((next - now) / 864e5), ann: next.getFullYear() - dt.y });
+    } catch (e) { skipped.push(who + ': ' + e.message); }
   });
   groups.forEach((rec, key) => { rec.events.sort((a, b) => a.days - b.days); rec.days = rec.events[0].days; ds.rows.set(key, rec); });
   for (const rec of ds.rows.values()) {
@@ -573,16 +639,18 @@ function ingest(ds, data) {
     });
     ds.feats.set(rec.key, feature(rec, rec.events ? { days: rec.days } : {}));
   }
+  if (!ds.rows.size) throw new Error('no valid rows in ' + ds.csv);
   ds.matched = [...ds.rows.values()];
   buildFilterPanel(ds, ranges);
   ds.loaded = true;
+  if (skipped.length) { console.warn(ds.csv + ': ' + skipped.length + ' rows skipped', skipped); toast(T[lang].skipped(skipped.length)); }
 }
 function loadDataset(ds) {
   return new Promise(resolve => {
-    Papa.parse(ds.csv, { download: true, header: true, skipEmptyLines: true,
-      error: () => { toast(T[lang].err); resolve(false); },
+    Papa.parse(ds.csv, { download: true, header: true, skipEmptyLines: true, transformHeader: h => h.replace(/^\uFEFF/, '').trim(),
+      error: () => { toast(T[lang].err + ' [' + ds.csv + ']'); resolve(false); },
       complete: res => {
-        try { ingest(ds, res.data); addLayers(ds); resolve(true); } catch (e) { console.error(e); toast(T[lang].err); resolve(false); }
+        try { ingest(ds, res.data); addLayers(ds); resolve(true); } catch (e) { console.error(e); toast(T[lang].err + ' [' + e.message + ']'); resolve(false); }
       } });
   });
 }
@@ -650,6 +718,7 @@ function refreshUI() {
   const t = T[lang], ds = cur;
   $('title').textContent = t[ds.title]; $('q').placeholder = t[ds.ph];
   $('ftxt').textContent = t.filters; $('ftitle').textContent = t.filters; $('freset').textContent = t.reset;
+  $('about-btn').title = ABOUT[lang].title; $('about-btn').setAttribute('aria-label', ABOUT[lang].title);
   document.querySelector('[data-ds="poi"]').textContent = t.tabPlaces; document.querySelector('[data-ds="fest"]').textContent = t.tabFest;
   document.querySelectorAll('#fbody [data-t]').forEach(e => { e.textContent = t[e.dataset.t] + (e.dataset.u ? ' (' + e.dataset.u + ')' : ''); });
   const lg = $('legend'); lg.hidden = !ds.events; $('tools').classList.toggle('has-legend', !!ds.events);
@@ -662,7 +731,7 @@ function setLang(l) {
   lang = l;
   try { localStorage.setItem('lang', l); } catch (e) {}
   document.documentElement.lang = l;
-  document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.l === l));
+  document.querySelectorAll('.lang button[data-l]').forEach(b => b.classList.toggle('on', b.dataset.l === l));
   refreshUI();
   if (popup && curRec) popup.setDOMContent(build(curRec, false));
   if (panelRec) panelContent.replaceChildren(build(panelRec, true));
@@ -680,7 +749,8 @@ async function switchTo(id) {
   refreshUI(); fitResults(ds);
 }
 
-document.querySelectorAll('.lang button').forEach(b => { b.onclick = () => setLang(b.dataset.l); });
+document.querySelectorAll('.lang button[data-l]').forEach(b => { b.onclick = () => setLang(b.dataset.l); });
+$('about-btn').onclick = () => { if (panelRec && panelRec.about) closePanel(); else openPanel({ about: true }); };
 document.querySelectorAll('.tabs button').forEach(b => { b.onclick = () => switchTo(b.dataset.ds); });
 $('lgbtn').onclick = () => setLegend(!legendOpen);
 $('ftoggle').onclick = () => { const o = $('fpanel').hidden; if (o && window.innerWidth <= 640) setLegend(false); $('fpanel').hidden = !o; $('ftoggle').setAttribute('aria-expanded', String(o)); };
