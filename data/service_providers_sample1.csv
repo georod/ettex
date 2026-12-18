@@ -1,0 +1,101 @@
+serial_id,nombre,actividad,clasificacion,categoria,provincia,canton,parroquia,calle_principal,interseccion,direccion,latitud,longitud
+322,El Oro & Restaurant,Alojamiento,Hostal,1 estrella,Orellana,Orellana,INÉS ARANGO (CAB. EN WESTERN),VIA CONONACO,VIA COCA,,-0.987691,-76.495056
+1600,S Sebastian S Internacional,Alojamiento,Hostal,2 estrellas,Zamora Chinchipe,Yantzaza,"YANTZAZA (YANZATZA), CABECERA CANTONAL",PRIMERO DE MAYO,AV. IVAN RIOFRIO,,-3.831696,-78.760182
+2251,Casa Esperanto,Alojamiento,Casa de huéspedes,Categoría única,Manabí,Puerto López,SALANGO,PRINCIPAL,S/N,,-1.659808,-80.820022
+7408,Principe Real,Alojamiento,Hotel,2 estrellas,Pichincha,Quito,QUITO,,,Av. America  S/N y Asuncion,"9977175,67","499719,38"
+1297,La Casa del Suizo,Alojamiento,Hostería,4 estrellas,Napo,Tena,AHUANO,QUITO,espejo,,-1.056596,-77.545967
+13839,Crepes y Coffe K.A.M,Alimentos y bebidas,Cafetería,Cuarta,Pichincha,San Miguel De Los Bancos,MINDO,,,VICENTE AGUIRRE Y AV. QUITO,,
+17532,Cafe Real,Alimentos y bebidas,Cafetería,Tercera,Guayas,Guayaquil,GUAYAQUIL (CAB. CANTONAL CAPITAL),,,"ALBORADA SEGUNDA ETAPA, MZ. AI, SL. 3",,
+2433,Ruta Cotopaxi,Alojamiento,Hotel,2 estrellas,Pichincha,Rumiñahui,SANGOLQUÍ,AV. JUAN DE SALINAS ,JUAN LARREA,,-0.346759,-78.427918
+1033,Maidith Galapagos Aparment Suites,Alojamiento,Hostal,3 estrellas,Galápagos,Santa Cruz,"PUERTO AYORA, CABECERA CANTONAL",CUCUVE,FLOREANA,,,
+337,Erika,Alojamiento,Hostal,1 estrella,Napo,Tena,"TENA, CABECERA CANTONAL Y CAPITAL PROVINCIAL",GABRIEL ESPINOZA ,ENTRE AV. DEL CHOFER Y AV PANO,,0,0
+9311,Marianela,Alojamiento,Hostal,Tercera,Guayas,Playas,"GENERAL VILLAMIL (PLAYAS, CAB. CANTONAL)",,,AV.ROLDOS Y PAQUISHA,,
+2410,del Valle,Alojamiento,Hostal,1 estrella,Loja,Loja,VALLE,SALVADOR BUSTAMANTE CELI,SANTA ROSA,,-4.00369,-79.210482
+9322,Mia Casita La,Alojamiento,Hosteria,Segunda,Guayas,Playas,"GENERAL VILLAMIL (PLAYAS, CAB. CANTONAL)",,,AV. CUARTA S/N ENTRE JAIME NUÑEZ Y ZENON MACIAS,,
+24338,Transportur S.A,Transporte turístico,Transporte terrestre,Transporte turístico,Pichincha,Rumiñahui,SANGOLQUI,,,AV. RUMIÑAHUI 528 Y QUINTA TRASVERSAL,,
+7516,Hidalgo House,Alojamiento,Hostal,2 estrellas,Pichincha,Quito,QUITO,,,SANTIAGO OE2-94 Y MANUEL LARREA,"78,50144","0,2071355"
+8078,Piketravel Cia. Ltda. Agencia de Viajes y Turismo,Operación,Operador turístico,Operador turístico,Pichincha,Quito,QUITO,,,Calle S 48 OE1-233 Geovanny Benitez,"9965096,459","494340,2165"
+2028,Gaspar - despensa Paola,Alojamiento,Hostal,1 estrella,Santa Elena,Santa Elena,MANGLARALTO,AVENIDA 10 AGOSTO,CALLE JAVIER LEDEZMA,,0,0
+9108,Portugal,Alojamiento,Hostal,Tercera,Tungurahua,Ambato,"AMBATO, CABECERA CANTONAL Y CAPITAL PROVINCIAL",,,JUAN CAJAS 01-36 Y ABDON CALDERON,,
+2246,Hosteria San Luis ,Alojamiento,Hostería,3 estrellas,El Oro,Pasaje,OCHOA LEÓN (MATRIZ),VIA A PASAJE CUENCA,VIA PASAJE CUENCA KM 71/2,,-3.32795,-79.743404
+24455,Papativo Tours,Transporte turístico,Transporte terrestre,Transporte turístico,Imbabura,Otavalo,OTAVALO (CAB. CANTONAL),,,CALLE JOSE PONCE PRADO,,
+626,Amazonico,Alojamiento,Hotel,2 estrellas,Pastaza,Pastaza,"PUYO, CABECERA CANTONAL Y CAPITAL PROVINCIAL",ATAHUALPA,GRAL.VILLAMIL SECTOR LA Y,,0,0
+5227,Cassave,Alimentos y bebidas,Cafetería,Segunda,Pichincha,Quito,QUITO,,,JUAN LEÓN MERA N22-15 Y JERÓNIMO CARRIÓN,"78,49400997161865","0,20410671830177307"
+3817,La Casa Naranja,Alojamiento,Casa de huéspedes,Categoría única,Santa Elena,Santa Elena,MANGLARALTO,ROSA MISTICA,CAÑAVERALES,,-1.796392,-80.759112
+595,Posada Real,Alojamiento,Hostal,3 estrellas,Pastaza,Pastaza,"PUYO, CABECERA CANTONAL Y CAPITAL PROVINCIAL",4 DE ENERO ,27 DE FEBRERO,,,
+6688,Embobate,Alimentos y bebidas,Cafetería,Segunda,Pichincha,Quito,CUMBAYA,,,PASAJE A SN Y AV. INTEROCEÁNICA (C.C. PASEO SAN FRANCISCO),"78,4365206","0,1991922"
+3802,Cuscungo Cotopaxi,Alojamiento,Hostal,2 estrellas,Cotopaxi,Latacunga,SAN JUAN DE PASTOCALLE,PRINCIPAL,S/N,,0.70502,78.59661
+2257,Jenniffer,Alojamiento,Hostal,1 estrella,Sucumbíos,Cuyabeno,"TARAPOA , CABECERA CANTONAL",AV. CUYABENO,S/N,,-0.271224,-75.753222
+171,Principe,Alojamiento,Hotel,3 estrellas,Azuay,Cuenca,EL SAGRARIO,JUAN JARAMILLO,LUIS CORDERO,,0,0
+277,Los Lirios,Alojamiento,Hotel,2 estrellas,Napo,Tena,"TENA, CABECERA CANTONAL Y CAPITAL PROVINCIAL",ANTONIO JOSE DE SUCRE,ABDON CALDERON,,-0.989819,-77.817163
+2798,Gran Bosque Dorado,Alojamiento,Hotel,2 estrellas,Orellana,Orellana,"PUERTO FRANCISCO DE ORELLANA (EL COCA), CABECERA CANTONAL Y CAPITAL PROVINCIAL",AV 9 DE OCTUBRE,PUTUMAYO,,-0.45714,-76.993239
+7092,David,Alojamiento,Hotel,2 estrellas,Pichincha,Quito,QUITO,,,jose Marti E4-53 y Av. Gran Colombia,0216127858,7850210571
+24300,Contratur San Cristobal,Transporte turístico,Transporte terrestre,Transporte turístico,Galápagos,San Cristóbal,"PUERTO BAQUERIZO MORENO, CAB CANTONAL Y CAPITAL PROVINCIAL",,,AV. QUITO Y COLON,,
+12818,Evita Cafe,Alimentos y bebidas,Cafetería,Tercera,Tungurahua,Baños De Agua Santa,"BAÑOS DE AGUA SANTA, CABECERA CANTONAL",,,CALLE C Y MARGARITAS,,
+847,Santa Rosa,Alojamiento,Hotel,2 estrellas,Santa Elena,Salinas,SANTA ROSA,via principal,12,,0,0
+7957,Ecuador Galápagos Travels,Operación,Operador turístico,Operador turístico,Pichincha,Quito,QUITO,,,AV. 12 DE OCTUBRE  E10-78 y VEINTIMILLA,"9976987,05","501061,81"
+2266,Galapagos Blue Evolution,Operación,Operador turístico,Operador turístico,Galápagos,San Cristóbal,"PUERTO BAQUERIZO MORENO, CABECERA CANTONAL Y CAPITAL PROVINCIAL",HERNAN MELVILLE,IGNACIO HERNANDEZ,,-0.90084298850,-89.6104312059
+2993,Ivagatour,Operación,Operador turístico,Operador turístico,Tungurahua,Baños De Agua Santa,"BAÑOS DE AGUA SANTA, CABECERA CANTONAL",16 DE DICIEMBRE,LUIS A. MARTINEZ,,-1.39852892051,-78.4211333468
+7363,Vittoria del Sur,Alojamiento,Hostal,2 estrellas,Pichincha,Quito,QUITO,,,Av. Cardenal de la Torre LOTE 12 y Av Teniente Hugo Ortiz,"9971885,287","496506,2869"
+9299,Palmita,Alojamiento,Hostal,Tercera,Guayas,Naranjal,"NARANJAL, CABECERA CANTONAL",,,ALAN PEÑARANDA Y CESAR AMADOR,,
+8856,Travesias Operadora Turistica ,Operación,Operador turístico,Operador turístico,Guayas,Playas,"GENERAL VILLAMIL (PLAYAS, CAB. CANTONAL)",,,KM 4.5 VIA A POSORJA JUNTO A LA CASA DE LA TORTUGA ,,
+2272,Biking Spirit,Operación,Operador turístico,Operador turístico,Chimborazo,Riobamba,LIZARZABURU,ILAPO,TIXAN,,-1.67772417079,-78.6629763990
+269,Palacio Imperial,Alojamiento,Hotel,4 estrellas,Carchi,Tulcán,GONZÁLEZ SUÁREZ,SUCRE,PICHINCHA,,0,0
+2737,Opeturmo ,Operación,Operador turístico,Operador turístico,Santa Elena,Santa Elena,MANGLARALTO,PRINCIPAL,RUTA DEL SPONDYLUS,,-1.88614267386,-80.7337510585
+2915,Royal,Alojamiento,Hostal,1 estrella,Tungurahua,Ambato,LA MERCED,AV. CEVALLOS,VARGAS TORRES,,,
+24353,Fastourvipsa,Transporte turístico,Transporte terrestre,Transporte turístico,Esmeraldas,Esmeraldas,ESMERALDAS (CAB. CANTONAL Y CAPITAL),,,ESPEJO 101 y RIO MATAJE,,
+23864,Mundo San Rafael,Intermediación,Centro de recreación turística,Primera,Guayas,General Antonio Elizalde,"GENERAL ANTONIO ELIZALDE (BUCAY), CAB CANTONAL",,,KM. 86 VIA NARANJITO - BUCAY,,
+2315,San Francisco,Alojamiento,Hostal,1 estrella,Loja,Calvas,CHILE, CARRERA CHILE ,PADRE ESTEBAN NARGANEZ,,-4.333146,-79.560928
+7041,Su Casa Bonita Internacional,Alojamiento,Hostal,1 estrella,Pichincha,Quito,QUITO,,,Portoviejo OE1-44 y Manuel Larrea,0206143633,7850003815
+3402,Los Guayacanes,Alojamiento,Hostal,3 estrellas,Loja,Zapotillo,"ZAPOTILLO, CABECERA CANTONAL",AV. QUITO,AV. JAIME ROLDÓS,,-4.387163,-80.242016
+11394,Cuatro Rios Beer Garden & Coffe,Alimentos y bebidas,Cafetería,Cuarta,Azuay,Cuenca,"CUENCA, CABECERA CANTONAL Y CAPITAL PROVINCIAL.",,,HERRERIAS S/N Y ACACIAS,,
+3021,Casa Mojanda,Alojamiento,Hostería,3 estrellas,Imbabura,Otavalo,SAN LUIS,VÍA A MOJANDA S/N KM 3.7,CALLE O,,0.217426,-78.30265
+1143,Coloma Galapagos Hostal,Alojamiento,Hostal,3 estrellas,Galápagos,Santa Cruz,"PUERTO AYORA, CABECERA CANTONAL",AVE.BALTRA,18 DE FEBRERO,,-0.743605480,-90.31566917
+21547,Bocaditos María Lorena,Alimentos y bebidas,Cafetería,Cuarta,Manabí,Manta,MANTA,,,VIA INTERBARRIAL,,
+9076,King David,Alojamiento,Hotel,Tercera,Sucumbíos,Lago Agrio,"NUEVA LOJA, CAB CANTONAL Y CAPITAL PROVINCIAL",,,FRANCISCO DE ORELLANA Y ELOY ALFARO0,,
+7461,Sierraluna,Alojamiento,Hostal,1 estrella,Pichincha,Quito,QUITO,,,Mariscal Sucre S13-05 y Juan Camacaro,"9972085,373","495705,3868"
+7328,Génesis Palace,Alojamiento,Hotel,2 estrellas,Pichincha,Quito,QUITO,,,Av. 18 de Septiembre OE1-123 Y Av. AmÉrica,"9977333,148","499698,2222"
+2188,Hostal Andersen & Vicuña,Alojamiento,Hostal,1 estrella,Guayas,General Antonio Elizalde,"GENERAL ANTONIO ELIZALDE (BUCAY), CABECERA CANTONAL",ELOY ALFARO,EMILIO QUIROGA,,-2.191561,-79.181042
+2649,Gomar Hotel,Alojamiento,Hostal,2 estrellas,Zamora Chinchipe,Zamora,ZAMORA,FRANCISCO DE ORELLANA,DIEGO DE VACA,,-4.067986,-78.955082
+4134,Internacional,Alojamiento,Hostal,Tercera,Santa Elena,Salinas,"SALINAS, CABECERA CANTONAL",,,CARRETERO A SALINAS,,
+7592,Casa Valladolid,Alojamiento,Hostal,2 estrellas,Pichincha,Quito,QUITO,,,valladolid e13-76 y pontevedra,,
+2317,Galapagos Tour Advisor,Operación,Operador turístico,Operador turístico,Galápagos,Santa Cruz,"PUERTO AYORA, CABECERA CANTONAL",AV. CHARLES DARWIN,INDEFATIGABLE,,-0.74359954054,-90.3123331256
+1106,Tortuga Bay,Alojamiento,Hotel,3 estrellas,Galápagos,Santa Cruz,BELLAVISTA,GARDEN,TOMAS DE BERLANGA,,,
+4845,Jervis Café delicatessen,Alimentos y bebidas,Cafetería,Segunda,Pichincha,Quito,QUITO,,,guipuzcoa e14-27 y lugo,,
+521,Rose Cottage,Alojamiento,Hostería,3 estrellas,Imbabura,Otavalo,SAN LUIS,VIA A MOJANDA,VIA MOJANDA,,0,0
+1711,Hosteria Los Cisnes,Alojamiento,Hostería,3 estrellas,Azuay,Santa Isabel,ABDÓN CALDERÓN (LA UNIÓN),SIN NOMBRE,VIA GIRON PASAJE,,,
+1241,Hurvinek,Alojamiento,Hostal,1 estrella,Santa Elena,Santa Elena,MANGLARALTO,CALLE 10 AGOSTO ,CALLE JOSE MEJIA,,0,0
+2420,La Estelita,Alojamiento,Hostería,5 estrellas,Imbabura,Ibarra,SAGRARIO,PRINCIPAL,,,0.346351,-78.090466
+11461,Coffee Brown,Alimentos y bebidas,Cafetería,Tercera,Azuay,Cuenca,"CUENCA, CABECERA CANTONAL Y CAPITAL PROVINCIAL.",,,AV. ORDOÑEZ LASSO S/N Y LOS OLIVOS,,
+8931,Servicios Turisticos El Murcielago,Operación,Operador turístico,Operador turístico,Manabí,Manta,MANTA,,,C.17 Y AV.11 B/CORDOVA,,
+2729,El Viejo y El Mar,Alojamiento,Hostal,1 estrella,Manabí,Portoviejo,CRUCITA,MALECON,CALLE 19,,-0.875332,-80.542316
+8158,Pequeña Fortuna La ,Alojamiento,Hostal,Segunda,El Oro,Santa Rosa,SANTA ROSA (CABECERA CANTONAL),,,OLMEDO Y OCTAVIO OCHOA,,
+18095,delicatessen Spot,Alimentos y bebidas,Cafetería,Segunda,Guayas,Guayaquil,GUAYAQUIL (CAB. CANTONAL CAPITAL),,,"CDLA. PUERTO AZUL, C.C. PIAZZA BLU, LOCAL #7, MZ. D-1, SOLAR #3",,
+12109,Kfecito R.S,Alimentos y bebidas,Cafetería,Tercera,Bolívar,Caluma,"CALUMA, CABECERA CANTONAL",,,HEROES DEL CENEPA Y SEGUNDO UPIANO,,
+2143,Valverde's,Alojamiento,Hostal,1 estrella,Tungurahua,Baños De Agua Santa,"BAÑOS DE AGUA SANTA, CABECERA CANTONAL",EUGENIO ESPEJO,JUAN LEON MERA,,0,0
+193,Cielo Azul,Alojamiento,Hotel,2 estrellas,Esmeraldas,Atacames,"ATACAMES, CABECERA CANTONAL",AV. 21 DE NOVIEMBRE,LAS ACACIAS,,0,0
+2008,Plaza Montecarlo,Alojamiento,Hotel,2 estrellas,Guayas,Guayaquil,TARQUI,AV. MIGUEL JIJON,Y CALLE PEATONAL 1,,-2.145429,-79.887857
+549,Hotel Paris,Alojamiento,Hotel,2 estrellas,Loja,Loja,EL SAGRARIO,10 de Agosto,Avenida Universitaria,,"3°59*35"" S","79°12*15"" O"
+1256,"""Casa Pimampiro""",Alojamiento,Casa de huéspedes,Categoría única,Galápagos,San Cristóbal,"PUERTO BAQUERIZO MORENO, CABECERA CANTONAL Y CAPITAL PROVINCIAL",AV. QUITO,RIOBAMBA,,0,0
+7240,Bonaventure,Alojamiento,Hostal,2 estrellas,Pichincha,Quito,QUITO,,,Amazonas  N24-29 y Joaquin Pinto,"9977686,576","500810,132"
+2483, Puro Amor,Alojamiento,Hostal,1 estrella,Sucumbíos,Lago Agrio,"NUEVA LOJA, CABECERA CANTONAL Y CAPITAL PROVINCIAL",VIA COLOMBIA,RIOBAMBA,,0.103641,-76.881124
+15543,Churrin Churron,Alimentos y bebidas,Cafetería,Primera,Guayas,Guayaquil,GUAYAQUIL (CAB. CANTONAL CAPITAL),,,"CDLA. LOS CEIBOS, AV BOMBERO S/N EDIFICIO RIOCENTRO LOS CEIBOS, LOCAL C-1 ",,
+6372,Cafe Politesse,Alimentos y bebidas,Cafetería,Segunda,Pichincha,Quito,QUITO,,,Vaca de Castro Oe5-200 y Machala,,
+6030,Juan Valdez Café,Alimentos y bebidas,Cafetería,Segunda,Pichincha,Quito,QUITO,,,Av. de la Prensa S/N Y Kennedy (C.C CONDADO SHOPPING),"9988397,01","501064,44"
+735,Hosteria Shell,Alojamiento,Hostería,3 estrellas,Pastaza,Mera,SHELL,LUIS CARRION ,PASTAZA ,,0,0
+7348,Hostal Portugal Petite,Alojamiento,Hostal,2 estrellas,Pichincha,Quito,QUITO,,,Luis Cordero E4-232 y Av. Amazonas,"9977778,37","500874,05"
+3092,C -Tur Travesias del Sur,Operación,Operador turístico,Operador turístico,Loja,Loja,SAN SEBASTIÁN,BERNARDO VALDIVIESO,QUITO Y JOSE FELIX,,-3.99263924799,-79.2015901207
+7390,La Viña de Tumbaco,Alojamiento,Hostal,1 estrella,Pichincha,Quito,TUMBACO,,,Eloy Alfaro  OE2-143 Vicente Rocafuerte,"9976893,01","510619,93"
+1201,Guadalupe Galapagos,Alojamiento,Lodge,4 estrellas,Galápagos,San Cristóbal,EL PROGRESO,VIA CERRO GATO,KM 3,,0,0
+24460,Ejecutivexpress,Transporte turístico,Transporte terrestre,Transporte turístico,Loja,Loja,LOJA,,,JUAN DE SALINAS 154-15 Y 18 DE NOVIEMBRE,,
+2047,Otavalos Inn,Alojamiento,Hostal,1 estrella,Imbabura,Otavalo,JORDÁN,31 de Octubre,Abdon Calderon,,NORTE,SUR
+15922,Juan Valdez Cafe,Alimentos y bebidas,Cafetería,Segunda,Guayas,Guayaquil,GUAYAQUIL (CAB. CANTONAL CAPITAL),,,BOYACA 1208 Y AV. 9 DE OCTUBRE,,
+8426,Bamboo Amazon Tour,Operación,Operador turístico,Operador turístico,Sucumbíos,Lago Agrio,"NUEVA LOJA, CAB CANTONAL Y CAPITAL PROVINCIAL",,,MONS. GONZALO LOPEZ MARAÑON Y JUAN LEON MERA,,
+20004,Cafetta,Alimentos y bebidas,Cafetería,Tercera,Pastaza,Pastaza,PUYO (CAB CANTONAL),,,SIMON BOLIVAR Y MANABI,,
+1766,Manabí,Alojamiento,Hotel,2 estrellas,Chimborazo,Riobamba,LIZARZABURU,Colon,Olmedo,,0,0
+8362,Caroltour,Operación,Operador turístico,Operador turístico,Santa Elena,Salinas,"SALINAS, CABECERA CANTONAL",,,MAR BRAVO CALLE AGUSTIN FEBRES CORDERO A 70 METROS DE ALCANTARILLADO ,,
+6505,Rene Rent Tour Ren-Tour Cia. Ltda,Transporte turístico,Transporte terrestre,Transporte turístico,Pichincha,Quito,ALANGASÍ,,,río putumayo  lt 1  y pasaje e,,
+1671,Mavaanic,Alojamiento,Hostal,2 estrellas,Azuay,Cuenca,EL VECINO,AVENIDA GIL RAMIREZ DAVALOS,EL CHORRO,,,
+1599,Ayahuasca Inn,Alojamiento,Casa de huéspedes,Categoría única,Morona Santiago,Morona,"MACAS, CABECERA CANTONAL Y CAPITAL PROVINCIAL",TRONCAL AMAZONICA VIA AL PUYO,S/N,,,
+8881,Salangome,Operación,Operador turístico,Operador turístico,Manabí,Puerto López,"PUERTO LOPEZ, CAB CANTONAL",,,BARRIO LAS MERCEDES JUNTO A CNT,,
+7007,J.W. Marriot,Alojamiento,Hotel,5 estrellas,Pichincha,Quito,QUITO,,,AV. ORELLANA  1172  y AV. AMAZONAS,0196991578,7848906708

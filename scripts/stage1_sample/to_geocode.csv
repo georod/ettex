@@ -1,0 +1,56 @@
+serial_id,nombre,actividad,province_std,canton_std,provincia,canton,parroquia,calle1,calle2,direccion,geocode_route,coord_note
+13839,Crepes y Coffe K.A.M,Alimentos y bebidas,PICHINCHA,SAN MIGUEL DE LOS BANCOS,Pichincha,San Miguel De Los Bancos,MINDO,,,VICENTE AGUIRRE Y AV. QUITO,street/address,empty
+17532,Cafe Real,Alimentos y bebidas,GUAYAS,GUAYAQUIL,Guayas,Guayaquil,GUAYAQUIL (CAB. CANTONAL CAPITAL),,,"ALBORADA SEGUNDA ETAPA, MZ. AI, SL. 3",street/address,empty
+1033,Maidith Galapagos Aparment Suites,Alojamiento,GALÁPAGOS,SANTA CRUZ,Galápagos,Santa Cruz,"PUERTO AYORA, CABECERA CANTONAL",CUCUVE,FLOREANA,,intersection,empty
+337,Erika,Alojamiento,NAPO,TENA,Napo,Tena,"TENA, CABECERA CANTONAL Y CAPITAL PROVINCIAL",GABRIEL ESPINOZA,ENTRE AV. DEL CHOFER Y AV PANO,,intersection,zero
+9311,Marianela,Alojamiento,GUAYAS,PLAYAS,Guayas,Playas,"GENERAL VILLAMIL (PLAYAS, CAB. CANTONAL)",,,AV.ROLDOS Y PAQUISHA,street/address,empty
+9322,Mia Casita La,Alojamiento,GUAYAS,PLAYAS,Guayas,Playas,"GENERAL VILLAMIL (PLAYAS, CAB. CANTONAL)",,,AV. CUARTA S/N ENTRE JAIME NUÑEZ Y ZENON MACIAS,street/address,empty
+24338,Transportur S.A,Transporte turístico,PICHINCHA,RUMIÑAHUI,Pichincha,Rumiñahui,SANGOLQUI,,,AV. RUMIÑAHUI 528 Y QUINTA TRASVERSAL,street/address,empty
+2028,Gaspar - despensa Paola,Alojamiento,SANTA ELENA,SANTA ELENA,Santa Elena,Santa Elena,MANGLARALTO,AVENIDA 10 AGOSTO,CALLE JAVIER LEDEZMA,,intersection,zero
+9108,Portugal,Alojamiento,TUNGURAHUA,AMBATO,Tungurahua,Ambato,"AMBATO, CABECERA CANTONAL Y CAPITAL PROVINCIAL",,,JUAN CAJAS 01-36 Y ABDON CALDERON,street/address,empty
+24455,Papativo Tours,Transporte turístico,IMBABURA,OTAVALO,Imbabura,Otavalo,OTAVALO (CAB. CANTONAL),,,CALLE JOSE PONCE PRADO,street/address,empty
+626,Amazonico,Alojamiento,PASTAZA,PASTAZA,Pastaza,Pastaza,"PUYO, CABECERA CANTONAL Y CAPITAL PROVINCIAL",ATAHUALPA,GRAL.VILLAMIL SECTOR LA Y,,intersection,zero
+595,Posada Real,Alojamiento,PASTAZA,PASTAZA,Pastaza,Pastaza,"PUYO, CABECERA CANTONAL Y CAPITAL PROVINCIAL",4 DE ENERO,27 DE FEBRERO,,intersection,empty
+171,Principe,Alojamiento,AZUAY,CUENCA,Azuay,Cuenca,EL SAGRARIO,JUAN JARAMILLO,LUIS CORDERO,,intersection,zero
+24300,Contratur San Cristobal,Transporte turístico,GALÁPAGOS,SAN CRISTOBAL,Galápagos,San Cristóbal,"PUERTO BAQUERIZO MORENO, CAB CANTONAL Y CAPITAL PROVINCIAL",,,AV. QUITO Y COLON,street/address,empty
+12818,Evita Cafe,Alimentos y bebidas,TUNGURAHUA,BAÑOS DE AGUA SANTA,Tungurahua,Baños De Agua Santa,"BAÑOS DE AGUA SANTA, CABECERA CANTONAL",,,CALLE C Y MARGARITAS,street/address,empty
+847,Santa Rosa,Alojamiento,SANTA ELENA,SALINAS,Santa Elena,Salinas,SANTA ROSA,,12,,street/address,zero
+9299,Palmita,Alojamiento,GUAYAS,NARANJAL,Guayas,Naranjal,"NARANJAL, CABECERA CANTONAL",,,ALAN PEÑARANDA Y CESAR AMADOR,street/address,empty
+8856,Travesias Operadora Turistica ,Operación,GUAYAS,PLAYAS,Guayas,Playas,"GENERAL VILLAMIL (PLAYAS, CAB. CANTONAL)",,,KM 4.5 VIA A POSORJA JUNTO A LA CASA DE LA TORTUGA,street/address,empty
+269,Palacio Imperial,Alojamiento,CARCHI,TULCAN,Carchi,Tulcán,GONZÁLEZ SUÁREZ,SUCRE,PICHINCHA,,intersection,zero
+2915,Royal,Alojamiento,TUNGURAHUA,AMBATO,Tungurahua,Ambato,LA MERCED,AV. CEVALLOS,VARGAS TORRES,,intersection,empty
+24353,Fastourvipsa,Transporte turístico,ESMERALDAS,ESMERALDAS,Esmeraldas,Esmeraldas,ESMERALDAS (CAB. CANTONAL Y CAPITAL),,,ESPEJO 101 y RIO MATAJE,street/address,empty
+23864,Mundo San Rafael,Intermediación,GUAYAS,GNRAL. ANTONIO ELIZALDE,Guayas,General Antonio Elizalde,"GENERAL ANTONIO ELIZALDE (BUCAY), CAB CANTONAL",,,KM. 86 VIA NARANJITO - BUCAY,street/address,empty
+11394,Cuatro Rios Beer Garden & Coffe,Alimentos y bebidas,AZUAY,CUENCA,Azuay,Cuenca,"CUENCA, CABECERA CANTONAL Y CAPITAL PROVINCIAL.",,,HERRERIAS S/N Y ACACIAS,street/address,empty
+21547,Bocaditos María Lorena,Alimentos y bebidas,MANABÍ,MANTA,Manabí,Manta,MANTA,,,VIA INTERBARRIAL,street/address,empty
+9076,King David,Alojamiento,SUCUMBÍOS,LAGO AGRIO,Sucumbíos,Lago Agrio,"NUEVA LOJA, CAB CANTONAL Y CAPITAL PROVINCIAL",,,FRANCISCO DE ORELLANA Y ELOY ALFARO0,street/address,empty
+4134,Internacional,Alojamiento,SANTA ELENA,SALINAS,Santa Elena,Salinas,"SALINAS, CABECERA CANTONAL",,,CARRETERO A SALINAS,street/address,empty
+7592,Casa Valladolid,Alojamiento,PICHINCHA,QUITO,Pichincha,Quito,QUITO,,,valladolid e13-76 y pontevedra,street/address,empty
+1106,Tortuga Bay,Alojamiento,GALÁPAGOS,SANTA CRUZ,Galápagos,Santa Cruz,BELLAVISTA,GARDEN,TOMAS DE BERLANGA,,intersection,empty
+4845,Jervis Café delicatessen,Alimentos y bebidas,PICHINCHA,QUITO,Pichincha,Quito,QUITO,,,guipuzcoa e14-27 y lugo,street/address,empty
+521,Rose Cottage,Alojamiento,IMBABURA,OTAVALO,Imbabura,Otavalo,SAN LUIS,VIA A MOJANDA,VIA MOJANDA,,intersection,zero
+1711,Hosteria Los Cisnes,Alojamiento,AZUAY,SANTA ISABEL,Azuay,Santa Isabel,ABDÓN CALDERÓN (LA UNIÓN),,VIA GIRON PASAJE,,street/address,empty
+1241,Hurvinek,Alojamiento,SANTA ELENA,SANTA ELENA,Santa Elena,Santa Elena,MANGLARALTO,CALLE 10 AGOSTO,CALLE JOSE MEJIA,,intersection,zero
+11461,Coffee Brown,Alimentos y bebidas,AZUAY,CUENCA,Azuay,Cuenca,"CUENCA, CABECERA CANTONAL Y CAPITAL PROVINCIAL.",,,AV. ORDOÑEZ LASSO S/N Y LOS OLIVOS,street/address,empty
+8931,Servicios Turisticos El Murcielago,Operación,MANABÍ,MANTA,Manabí,Manta,MANTA,,,C.17 Y AV.11 B/CORDOVA,street/address,empty
+8158,Pequeña Fortuna La ,Alojamiento,EL ORO,SANTA ROSA,El Oro,Santa Rosa,SANTA ROSA (CABECERA CANTONAL),,,OLMEDO Y OCTAVIO OCHOA,street/address,empty
+18095,delicatessen Spot,Alimentos y bebidas,GUAYAS,GUAYAQUIL,Guayas,Guayaquil,GUAYAQUIL (CAB. CANTONAL CAPITAL),,,"CDLA. PUERTO AZUL, C.C. PIAZZA BLU, LOCAL #7, MZ. D-1, SOLAR #3",street/address,empty
+12109,Kfecito R.S,Alimentos y bebidas,BOLIVAR,CALUMA,Bolívar,Caluma,"CALUMA, CABECERA CANTONAL",,,HEROES DEL CENEPA Y SEGUNDO UPIANO,street/address,empty
+2143,Valverde's,Alojamiento,TUNGURAHUA,BAÑOS DE AGUA SANTA,Tungurahua,Baños De Agua Santa,"BAÑOS DE AGUA SANTA, CABECERA CANTONAL",EUGENIO ESPEJO,JUAN LEON MERA,,intersection,zero
+193,Cielo Azul,Alojamiento,ESMERALDAS,ATACAMES,Esmeraldas,Atacames,"ATACAMES, CABECERA CANTONAL",AV. 21 DE NOVIEMBRE,LAS ACACIAS,,intersection,zero
+1256,"""Casa Pimampiro""",Alojamiento,GALÁPAGOS,SAN CRISTOBAL,Galápagos,San Cristóbal,"PUERTO BAQUERIZO MORENO, CABECERA CANTONAL Y CAPITAL PROVINCIAL",AV. QUITO,RIOBAMBA,,intersection,zero
+15543,Churrin Churron,Alimentos y bebidas,GUAYAS,GUAYAQUIL,Guayas,Guayaquil,GUAYAQUIL (CAB. CANTONAL CAPITAL),,,"CDLA. LOS CEIBOS, AV BOMBERO S/N EDIFICIO RIOCENTRO LOS CEIBOS, LOCAL C-1",street/address,empty
+6372,Cafe Politesse,Alimentos y bebidas,PICHINCHA,QUITO,Pichincha,Quito,QUITO,,,Vaca de Castro Oe5-200 y Machala,street/address,empty
+735,Hosteria Shell,Alojamiento,PASTAZA,MERA,Pastaza,Mera,SHELL,LUIS CARRION,PASTAZA,,intersection,zero
+1201,Guadalupe Galapagos,Alojamiento,GALÁPAGOS,SAN CRISTOBAL,Galápagos,San Cristóbal,EL PROGRESO,VIA CERRO GATO,KM 3,,intersection,zero
+24460,Ejecutivexpress,Transporte turístico,LOJA,LOJA,Loja,Loja,LOJA,,,JUAN DE SALINAS 154-15 Y 18 DE NOVIEMBRE,street/address,empty
+2047,Otavalos Inn,Alojamiento,IMBABURA,OTAVALO,Imbabura,Otavalo,JORDÁN,31 de Octubre,Abdon Calderon,,intersection,unreadable: NORTE / SUR
+15922,Juan Valdez Cafe,Alimentos y bebidas,GUAYAS,GUAYAQUIL,Guayas,Guayaquil,GUAYAQUIL (CAB. CANTONAL CAPITAL),,,BOYACA 1208 Y AV. 9 DE OCTUBRE,street/address,empty
+8426,Bamboo Amazon Tour,Operación,SUCUMBÍOS,LAGO AGRIO,Sucumbíos,Lago Agrio,"NUEVA LOJA, CAB CANTONAL Y CAPITAL PROVINCIAL",,,MONS. GONZALO LOPEZ MARAÑON Y JUAN LEON MERA,street/address,empty
+20004,Cafetta,Alimentos y bebidas,PASTAZA,PASTAZA,Pastaza,Pastaza,PUYO (CAB CANTONAL),,,SIMON BOLIVAR Y MANABI,street/address,empty
+1766,Manabí,Alojamiento,CHIMBORAZO,RIOBAMBA,Chimborazo,Riobamba,LIZARZABURU,Colon,Olmedo,,intersection,zero
+8362,Caroltour,Operación,SANTA ELENA,SALINAS,Santa Elena,Salinas,"SALINAS, CABECERA CANTONAL",,,MAR BRAVO CALLE AGUSTIN FEBRES CORDERO A 70 METROS DE ALCANTARILLADO,street/address,empty
+6505,Rene Rent Tour Ren-Tour Cia. Ltda,Transporte turístico,PICHINCHA,QUITO,Pichincha,Quito,ALANGASÍ,,,río putumayo lt 1 y pasaje e,street/address,empty
+1671,Mavaanic,Alojamiento,AZUAY,CUENCA,Azuay,Cuenca,EL VECINO,AVENIDA GIL RAMIREZ DAVALOS,EL CHORRO,,intersection,empty
+1599,Ayahuasca Inn,Alojamiento,MORONA SANTIAGO,MORONA,Morona Santiago,Morona,"MACAS, CABECERA CANTONAL Y CAPITAL PROVINCIAL",TRONCAL AMAZONICA VIA AL PUYO,,,street/address,empty
+8881,Salangome,Operación,MANABÍ,PUERTO LOPEZ,Manabí,Puerto López,"PUERTO LOPEZ, CAB CANTONAL",,,BARRIO LAS MERCEDES JUNTO A CNT,street/address,empty

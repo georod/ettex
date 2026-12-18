@@ -1,0 +1,63 @@
+note: the gazetteer's lat and lon columns were swapped; corrected
+gazetteer: 224 cantons in 25 provinces
+7132 records
+
+coordinate status:
+coord_status
+missing     4513
+valid       1574
+repaired    1019
+suspect       26
+
+what was repaired:
+coord_note
+comma decimal                                 681
+projected coordinates (TM Quito) converted    434
+longitude sign flipped                        296
+decimal point restored                        296
+latitude sign flipped                         286
+latitude and longitude swapped                233
+far from declared canton                       26
+degrees-minutes-seconds converted              18
+projected coordinates (UTM 17S) converted       6
+northing/easting swapped                        6
+projected coordinates (UTM 18S) converted       6
+projected coordinates (UTM 18N) converted       3
+projected coordinates (UTM 17N) converted       3
+
+why records are missing:
+coord_note
+empty                      3444
+zero                        960
+outside Ecuador              57
+unreadable text              35
+outside declared canton      17
+
+most common unreadable latitud / longitud values (are these 'no value' markers?):
+latitud          longitud      
+SN               SN                2
+-2.89535-78.997  -78.997289        1
+0                250m2             1
+                 27.90             1
+                 o                 1
+                 NACIONAL          1
+100 metros       100 metros        1
+1000             1000              1
+120              800               1
+1                MALECON           1
+160              160               1
+1°34.1859" SUR   77°55-0176" OE    1
+
+best geocoding route for the missing ones:
+geocode_route
+street/address    3023
+intersection      1467
+name only           23
+
+canton names not matched to the gazetteer: 0 records (0 different spellings)
+Series([], )
+
+records sharing one identical coordinate with 4+ others (possible centroid placeholders): 39
+
+139 records to look at are listed in review.csv
+files written to stage1_out/
