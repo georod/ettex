@@ -1,0 +1,37 @@
+note: the gazetteer's lat and lon columns were swapped; corrected
+gazetteer: 224 cantons in 25 provinces
+100 records
+
+coordinate status:
+coord_status
+missing     55
+valid       27
+repaired    18
+
+what was repaired:
+coord_note
+comma decimal                                 13
+projected coordinates (TM Quito) converted    10
+latitude sign flipped                          4
+longitude sign flipped                         4
+latitude and longitude swapped                 3
+decimal point restored                         3
+degrees-minutes-seconds converted              1
+
+why records are missing:
+coord_note
+empty              40
+zero               14
+unreadable text     1
+
+best geocoding route for the missing ones:
+geocode_route
+street/address    36
+intersection      19
+
+canton names not matched to the gazetteer: 0 records (0 different spellings)
+Series([], )
+
+records sharing one identical coordinate with 4+ others (possible centroid placeholders): 0
+
+files written to stage1_sample/

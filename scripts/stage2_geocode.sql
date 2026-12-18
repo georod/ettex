@@ -14,6 +14,7 @@ CREATE EXTENSION IF NOT EXISTS postgis;
 CREATE EXTENSION IF NOT EXISTS pg_trgm;
 CREATE EXTENSION IF NOT EXISTS unaccent;
 
+<<<<<<< HEAD
 -- 0b. views on the full OSM import: named roads and tourism/food/travel places ----------------------------
 CREATE OR REPLACE VIEW osm_streets AS
     SELECT way_id AS osm_id, tags->>'name' AS name, tags->>'alt_name' AS alt_name, tags->>'highway' AS highway, geom

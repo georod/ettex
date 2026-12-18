@@ -1,0 +1,140 @@
+serial_id,nombre,provincia,canton,latitud,longitud,lat_fix,lon_fix,coord_status,coord_note,dup_count
+30,Gina's Cafe de La Casa Suc.,Loja,Loja,1,1,,,missing,outside Ecuador,
+52,Central Pan & Cafe,Azuay,Cuenca,-0.222363,-78.440496,-0.22236,-78.4405,suspect,303 km from declared canton,1
+53,Super Caffe,Pastaza,Pastaza,-1.4803478,-78.002364,-1.48035,-78.00236,suspect,139 km from declared canton,1
+56,Shawarma,Pastaza,Pastaza,-1.4813265,-77.9987216,-1.48133,-77.99872,suspect,138 km from declared canton,1
+66,Rey Paletas Puyo,Pastaza,Pastaza,-1.478783,-77.9995,-1.47878,-77.9995,suspect,138 km from declared canton,1
+80,Bubble Waffle Rolls,Pastaza,Pastaza,-1.485564,-78.003771,-1.48556,-78.00377,suspect,138 km from declared canton,1
+96,El Fariseo,Pastaza,Pastaza,-1.486234,-77.999735,-1.48623,-77.99974,suspect,138 km from declared canton,1
+431,Complejo Vacacional Olympus,Chimborazo,Cumandá,5KM VIA BUCAY,5KM VIA PANAMER,,,missing,outside Ecuador,
+522,Laspalmas,Pastaza,Pastaza,-1.483095,-77.998869,-1.4831,-77.99887,suspect,138 km from declared canton,1
+726,delfin Rosado,Pastaza,Pastaza,"-1,46667","-77,9833",-1.46667,-77.9833,suspect,comma decimal; 137 km from declared canton,1
+910,Wittmer,Galápagos,San Cristóbal,12,12,,,missing,outside Ecuador,
+983,Red Mangroveinn,Galápagos,Santa Cruz,-074,-90.31,,,missing,outside Ecuador,
+1161,Mi En Cuenca,Azuay,Cuenca,2600 msnm,20.00m,,,missing,outside declared canton,
+1215,Jardín de Helena,Galápagos,San Cristóbal,-2.32636977624,-81.4330485165,,,missing,outside Ecuador,
+1386,Rodelu,Cotopaxi,Latacunga,-89.999997,-78.381786,,,missing,outside Ecuador,
+1619,Gran del Coca C.P.,Orellana,Orellana,15,15,,,missing,outside Ecuador,
+1648,Residencial Casa Blanca,Sucumbíos,Lago Agrio,0 4' 58'' N,76 52' 48'' O,,,missing,outside Ecuador,
+1712,Flor de Tarqui,Pastaza,Pastaza,-1.525304,-78.00205,-1.5253,-78.00205,suspect,137 km from declared canton,1
+1722,Hosteria Playta Escondida,Zamora Chinchipe,Zamora,1734mtrs  ,1734,,,missing,outside declared canton,
+1735,Nallely,Sucumbíos,Shushufindi,3 plantas ,150,,,missing,outside Ecuador,
+1753,Turismo Inn,Pastaza,Pastaza,-1.48937,-78.008943,-1.48937,-78.00894,suspect,139 km from declared canton,1
+1757,Hosteria Equus Erro,Manabí,Puerto López,":  1°38'51.92""S","80°49'31.65""O",,,missing,outside declared canton,
+1814,Maria,Pastaza,Pastaza,-1.509458,-78.012543,-1.50946,-78.01254,suspect,138 km from declared canton,1
+1847,Blue Sky,Azuay,Cuenca,722965.08 m E,9680104.43 m S,,,missing,outside Ecuador,
+1885,La Casa del Sombrero,Santa Elena,Santa Elena,-15.950106,-5.683193,,,missing,outside Ecuador,
+1893,Aventuras Cielsa ,Manabí,Puerto López,15,15,,,missing,outside Ecuador,
+1954,Villa Ana María,Azuay,Cuenca,100MTS2,100MTS2,,,missing,outside declared canton,
+1964,Rey Plaza,Loja,Puyango,4'02'S,80'01'W,,,missing,outside declared canton,
+2002,Hostal Frankmar,Santa Elena,Salinas,-49.633486,60.779285,,,missing,outside Ecuador,
+2012,Bamboo Amazon Tours,Sucumbíos,Putumayo,-1.89542333817,-2.20832043851,,,missing,outside Ecuador,
+2030,Hostal Mi Estacion,Azuay,Santa Isabel,10,8,,,missing,outside Ecuador,
+2057,Casa Thaisha,Santa Elena,Santa Elena,-15.968797,-5.710831,,,missing,outside Ecuador,
+2063,D' Amores,Los Ríos,Valencia,10.10,10.10,,,missing,outside Ecuador,
+2074,La Casa Cuencana N 2,Azuay,Cuenca,10,25,,,missing,outside Ecuador,
+2077,La Paz,Azuay,Cuenca,15,72,,,missing,outside Ecuador,
+2087,Milagro Inn,Guayas,Milagro,1.1,1.2,,,missing,outside Ecuador,
+2094,Hosteria Luzcelinda,Morona Santiago,Sucúa,-0.000087,0.000081,,,missing,outside Ecuador,
+2123,Monte Libano,Manabí,Puerto López,85.051129,-180,,,missing,outside Ecuador,
+2162,Cabañas Terranova,Santa Elena,Santa Elena,-15.983257,-5.694008,,,missing,outside Ecuador,
+2174,Kevin de San Isidro,Pichincha,Rumiñahui,0.000262,0.002189,,,missing,outside Ecuador,
+2179,El Portal La Tola,Pichincha,Rumiñahui,-0.008517,0.037572,,,missing,outside Ecuador,
+2181,La dehesa,Loja,Loja,0.000097,0.0003,,,missing,outside Ecuador,
+2185,Gran Cofanes,Pastaza,Pastaza,18 am x 166296,X9835530,,,missing,outside declared canton,
+2212,Coturpa,Napo,Quijos,0.012369,0.013173,,,missing,outside Ecuador,
+2235,Quindeloma Art And Gallery,Chimborazo,Riobamba,56,32,,,missing,outside Ecuador,
+2302,Galapagos Booking Travel,Galápagos,San Cristóbal,-1.721207112,-89.89242552,,,missing,outside declared canton,
+2305,Vista Al Valle,Azuay,Santa Isabel,20 metros ,20 metros ,,,missing,outside Ecuador,
+2332,Lf,Pastaza,Pastaza,-14887,-78.0068,,,missing,outside declared canton,
+2340,El San Francisco,Orellana,Orellana,-2.35014,-66.467285,,,missing,outside Ecuador,
+2402,Makana Resort,Esmeraldas,Atacames,10,20,,,missing,outside Ecuador,
+2468,Indanza,Morona Santiago,Limón Indanza,780.667, 9.661.738,,,missing,outside declared canton,
+2499,Tropical Adventures S.A. Adv,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2528,Hayawaska Touris Cia Ltad,Pastaza,Pastaza,-1.4882265,-78.0031056999,-1.48823,-78.00311,suspect,138 km from declared canton,2
+2532,Hachacaspi,Pastaza,Pastaza,-1.482465,-78.000269,-1.48246,-78.00027,suspect,138 km from declared canton,1
+2541,Piquero Patas Azules,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2542,Romares Expedition,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2559,Arroyo del Valle,Azuay,Santa Isabel,79°20.,1.5 kmts.,,,missing,outside declared canton,
+2561,Orkidea Lodge,Pastaza,Pastaza,"1°34.1859"" SUR","77°55-0176"" OE",-1.56976,-77.91696,suspect,degrees-decimal minutes converted; 126 km from declared canton,1
+2584,El Chato C . Ltda,Galápagos,Santa Cruz,-0.6393592,-90.3371889,-0.63936,-90.33719,valid,,8
+2631,Tunel Ocean,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2637,Molino Tropical ,Loja,Loja,1.000 MÉTROS ,10.000 MÉTROS,,,missing,outside Ecuador,
+2669,Native Jungle,Pastaza,Pastaza,-1.4882265,-78.0031056999,-1.48823,-78.00311,suspect,138 km from declared canton,2
+2672,Discovery Galapagos2,Galápagos,Santa Cruz,-0.6393592,-90.3371889,-0.63936,-90.33719,valid,,8
+2677,Radisson Guayaquil,Guayas,Guayaquil,77.5,2.00,,,missing,outside declared canton,
+2685,Albemarle Tours Cia. Ltda,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2728,Tuneles Tour,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2730,Tours Tintoreras y Pinguinos,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2794,Seventours S.A,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2823,Hosteria Lago de Cristal,Azuay,Girón,-3.1614933,"-791854805,13z",,,missing,outside Ecuador,
+2835,Pahoehoe Galapagos Tours,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2856,Albatros Tours,Galápagos,Santa Cruz,-0.6393592,-90.3371889,-0.63936,-90.33719,valid,,8
+2877,Volcanic Paradise Travel Agency,Galápagos,Santa Cruz,-0.6393592,-90.3371889,-0.63936,-90.33719,valid,,8
+2890,Expediciones El Pigual,Pastaza,Pastaza,-1.47967040483,-77.9966410249,-1.47967,-77.99664,suspect,138 km from declared canton,1
+2910,Volcan Alcedo,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2912,Galapagos Hotspot,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2920,Galapagos Blue And Green Travel & Tour,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2921,Eclipse,Azuay,Guachapala,-0.226025959,-78.50594433,-0.22603,-78.50594,suspect,283 km from declared canton,1
+2937,Sierra Negra Xpeditions,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2944,Jordan,Manabí,Manta,89.999997,-159.999647,,,missing,outside Ecuador,
+2953,Galapagos Shark,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2954,Isatourex,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2958,Galway S.A.,Galápagos,Santa Cruz,-0.6393592,-90.3371889,-0.63936,-90.33719,valid,,8
+2963,Galatourex S.A,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+2972,Hosteria Santa Barbara,Azuay,Gualaceo,2000m,2000m,,,missing,outside declared canton,
+3112,Victoria Suites,Santo Domingo De Los Tsáchilas,Santo Domingo,045,038,,,missing,outside Ecuador,
+3116,Kayos Travel,Tungurahua,Baños De Agua Santa,-1.0,-1.0,,,missing,outside Ecuador,
+3119,Sierra Selva Aventuras Siseaventours Cia Ltda,Tungurahua,Baños De Agua Santa,85.05112877980,-180.0,,,missing,outside Ecuador,
+3142,Ninfatour S.A.,Galápagos,Santa Cruz,-0.6393592,-90.3371889,-0.63936,-90.33719,valid,,8
+3150,Otmantaraya,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+3170,Newyork,El Oro,Machala,1713,1713,,,missing,outside declared canton,
+3187,Isvolactiv,Galápagos,Isabela,-1.49737776327,-0.88574208691,,,missing,outside Ecuador,
+3211,Ecokichwa Tours,Napo,Tena,38.22993088940,-121.877120734,,,missing,outside Ecuador,
+3231,Aventuras de Montaña,Chimborazo,Riobamba,12,3,,,missing,outside Ecuador,
+3240,Paddle To The Penguins Galapagos,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+3259,Doguitours Cia. Ltda.,Tungurahua,Baños De Agua Santa,0.1515393447,-1.189685795,,,missing,outside Ecuador,
+3286,Adventure Islands,Galápagos,Isabela,-1.831239,-78.1834059999,-1.83124,-78.18341,suspect,1443 km from declared canton,1
+3340,Novia del Pacifico,Guayas,Playas,1,1,,,missing,outside Ecuador,
+3377,Las Estaciastour Cia. Ltda.,Pastaza,Pastaza,-1.490153136,-78.00599813,-1.49015,-78.006,suspect,139 km from declared canton,1
+3401,Alarcon Tours,Santo Domingo De Los Tsáchilas,Santo Domingo,1.9213704508,-85.18853339,,,missing,outside Ecuador,
+3405,Travel Agency Galapagos Paradise- Dreams,Galápagos,Santa Cruz,-0.6393592,-90.3371889,-0.63936,-90.33719,valid,,8
+3423,Papangu Turismo Ecologico Selvatico y Hoteles Cia. Ltda.,Pastaza,Pastaza,-1.486717423,-78.00106427,-1.48672,-78.00106,suspect,138 km from declared canton,1
+3427,Santa Ana Travel Asesores de Visas  ,Azuay,Cuenca,17662,17662,,,missing,outside declared canton,
+3440,El Pigual,Pastaza,Pastaza,-1.479475,-77.995626,-1.47948,-77.99563,suspect,138 km from declared canton,1
+3466,Isabela Dive Center,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+3474,Oceam Explorers,Manabí,Puerto López,-3.265467,-79.999764,-3.26547,-79.99976,suspect,208 km from declared canton,1
+3486,Gran Hotel Cofanes & Casabe Restaurant,Pastaza,Pastaza,-1.485962,-77.998771,-1.48596,-77.99877,suspect,138 km from declared canton,1
+3491,Galanative S.A,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+3515,Galapagosoutdoors,Galápagos,Santa Cruz,-0.6393592,-90.3371889,-0.63936,-90.33719,valid,,8
+3525,Ostrero del Pacifico,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+3568,Scuba Galapagos Isabela,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+3574,Jamu Lodge,Sucumbíos,Putumayo,-0.206542,-78.489761,-0.20654,-78.48976,suspect,265 km from declared canton,1
+3636,Hostería Flor de Canela,Pastaza,Pastaza,-1.477052,-77.997627,-1.47705,-77.99763,suspect,138 km from declared canton,1
+3643,Hostal Cumanda,Pastaza,Pastaza,-1.487965,-78.004732,-1.48796,-78.00473,suspect,138 km from declared canton,1
+3651,Architravel,Galápagos,Isabela,-0.8292374,-91.1353020000,-0.82924,-91.1353,valid,,23
+3662,Hostal El Che,Cañar,Azogues,2'44.3814'S,78'50.916'O,,,missing,outside declared canton,
+3682,Hotel El Quijote,Azuay,Cuenca,2,2,,,missing,outside Ecuador,
+3779,Floreana Post Office Tours,Galápagos,San Cristóbal,-1.274193979,-90.48797025,-1.27419,-90.48797,suspect,128 km from declared canton,1
+6320,Empanadas Campo Viejo,Pichincha,Quito,"9980033,56","9980033,56",,,missing,outside Ecuador,
+6448,Sabores Cafeteria de La Japon,Pichincha,Quito,"9980586,8","9980586,8",,,missing,outside Ecuador,
+6882,El Español,Pichincha,Quito,"9989044,021","512599,4426",-0.09904,-78.38687,repaired,comma decimal; projected coordinates (TM Quito) converted,8
+6895,Amazonia Cafe,Pichincha,Quito,"989044,0211","512599,4426",,,missing,outside Ecuador,
+6896,Tres Trio,Pichincha,Quito,"9989044,021","512599,4426",-0.09904,-78.38687,repaired,comma decimal; projected coordinates (TM Quito) converted,8
+6897,Amazonia Cafe,Pichincha,Quito,"9989044,021","512599,4426",-0.09904,-78.38687,repaired,comma decimal; projected coordinates (TM Quito) converted,8
+6898,Amazonia Cafe,Pichincha,Quito,"9989044,021","512599,4426",-0.09904,-78.38687,repaired,comma decimal; projected coordinates (TM Quito) converted,8
+6904,Budget Rent A Car,Pichincha,Quito,"9989044,021","512599,4426",-0.09904,-78.38687,repaired,comma decimal; projected coordinates (TM Quito) converted,8
+6906,Avis,Pichincha,Quito,"9989044,021","512599,4426",-0.09904,-78.38687,repaired,comma decimal; projected coordinates (TM Quito) converted,8
+6909,Amazonia Café,Pichincha,Quito,"9989044,021","512599,4426",-0.09904,-78.38687,repaired,comma decimal; projected coordinates (TM Quito) converted,8
+6998,Imperial,Pichincha,Quito,"972125,96","497977,54",,,missing,outside Ecuador,
+7184,Ikala Quito Hotel,Pichincha,Quito,"977141,7691","501104,8345",,,missing,outside Ecuador,
+7322,Airport Garden,Pichincha,Quito,"979873,3209","516870,3903",,,missing,outside Ecuador,
+7323,Casa El Eden,Pichincha,Quito,"975871,6863","499052,9096",,,missing,outside Ecuador,
+7370,La Casona de La Ronda,Pichincha,Quito,"975144,8825","498475,7124",,,missing,outside Ecuador,
+7413,Sumaq Kay,Pichincha,Quito,0992795,"508222,92",,,missing,outside declared canton,
+7437,Capitolio Alegre,Pichincha,Quito,"985597,1158","503379,5569",,,missing,outside Ecuador,
+7454,Wyndham Quito,Pichincha,Quito,"9989044,021","512599,4426",-0.09904,-78.38687,repaired,comma decimal; projected coordinates (TM Quito) converted,8
+7485,Hostal Liz,Pichincha,Quito,"975774,2657","499204,4361",,,missing,outside Ecuador,
+7748,Ecuador Nature Expeditions,Pichincha,Quito,"987571,4825","500031,7219",,,missing,outside Ecuador,
+7822,Geo Reisen,Pichincha,Quito,"979530,78","501213,08",,,missing,outside Ecuador,
+8133,Neotropical Nature & Birding Trips,Pichincha,Quito,"984129,0834","500110,3282",,,missing,outside Ecuador,
